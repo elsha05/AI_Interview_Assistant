@@ -1,0 +1,8 @@
+
+venv/
+.venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+data/users.json
+data/user_history/
